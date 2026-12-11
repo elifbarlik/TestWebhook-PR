@@ -6,3 +6,4 @@ def search_notes(term):
     return conn.execute(f"SELECT id, body FROM notes WHERE body LIKE '%{term}%'").fetchall()
 # touch
 # touch2
+# touch3
